@@ -1,0 +1,79 @@
+<!-- Here is a broken pricing card snippet. Fix all layout issues, fix spelling errors like "box-shdow", close all HTML tags correctly, and improve responsiveness.
+
+Then refactor the code into a reusable Web Component called <pricing-card> that accepts props:
+- title
+- price
+- features (array)
+
+Requirements:
+• Clean, semantic HTML
+• Modern CSS (rounded corners, shadow, responsive width)
+• Keep styles encapsulated
+• Make the button fully responsive and interactive
+• Return the BEFORE and AFTER version
+• Provide fully working final HTML so I can paste into a file and test
+
+Here is the broken code: -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<style>
+.pricing {
+width: 300px;
+margin: auto;
+background-color: #fff;
+box-shdow: 0 0 10px #ccc;
+padding: 10px;
+text-align: left;
+}
+
+.title {
+font-size: 22px;
+font-weight: bold;
+}
+
+.price {
+font-size: 18px;
+color: green;
+}
+
+.features {
+list-style: none;
+padding-left: 0;
+}
+
+.features li {
+padding: 4px;
+border-bottom: 1px solid #eee;
+}
+
+.btn {
+background: blue;
+color: white;
+padding: 10px 20px;
+border: none;
+margin-top: 10px;
+}
+
+.btn:hover {
+background: darkblue;
+}
+</style>
+</head>
+<body>
+
+<div class="pricing">
+<h2 class="title">Basic Plan<h2>
+<p class="price">$9.99 /month</p>
+
+<ul class="features">
+<li>1 GB Storage</li>
+<li>Basic Support</li>
+<li>All Core Features</li>
+</ul>
+
+<button class="btn">Start Trial</button>
+</div>
+
+</body>
+</html> -->
